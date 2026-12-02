@@ -19,7 +19,7 @@
 9. Выводим значение **count**.
 10. Конец.
 ### Блок-схема:
-![diagram1]()
+![diagram1](https://github.com/ArtificialEntity/Lab_13/blob/main/Lab_13_diagram.png)
 ## 2. Реализация программы
 ```﻿c
 #define _CRT_SECURE_NO_WARNINGS
